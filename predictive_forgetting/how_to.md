@@ -30,7 +30,7 @@ Change `training_frames` to the name of the folder with your training footage. I
 CHECKPOINT_OUT = "predictive_forgetting_video_1.pt"
 ```
 
-Then you know which footage you trained it on.
+"video_1" here corresponds to the training footage used. By including this in the name, you know which footage you trained it on.
 
 > ⚠️ Change the name every time. Otherwise, your old model is overwritten!
 
