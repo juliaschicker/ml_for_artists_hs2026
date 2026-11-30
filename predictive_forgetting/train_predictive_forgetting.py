@@ -48,12 +48,12 @@ from predictive_forgetting_model import PredictiveForgettingAutoencoder
 # ─── PARAMETERS ─────────────────────────────────────────────────────────────
 
 # TODO change folder name here. Folder cannot contain any spaces and must be at the same folder height as this file.
-FRAMES_DIR     = "training_footage_re"  # directory of source frames (any cv2-readable image)
+FRAMES_DIR     = "training_footage"  # directory of source frames (any cv2-readable image)
 # This says which file ending the script is looking for
 FRAME_GLOB     = "*.jpg"
 
 # The name of your model. I usually include the parameters I used in the file name, so I know which model was trained how.
-CHECKPOINT_OUT = "predictive_forgetting_model_re_latent_dim_16_succ_3.pt"
+CHECKPOINT_OUT = "predictive_forgetting_model_video_1.pt"
 
 # (height, width) frames are resized to -- 16:9, both dims divisible by
 # 2^len(CHANNELS)=16 (required for the 4 stride-2 downsampling layers below).

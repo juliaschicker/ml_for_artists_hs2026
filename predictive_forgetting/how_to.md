@@ -34,7 +34,7 @@ CHECKPOINT_OUT = "predictive_forgetting_video_1.pt"
 
 > ⚠️ Change the name every time. Otherwise, your old model is overwritten!
 
-**4.** Save and close the file.
+**4.** Save the file.
 
 **5.** In your terminal, make sure you are in the `predictive_forgetting` folder. Check the text right before your cursor.
 
