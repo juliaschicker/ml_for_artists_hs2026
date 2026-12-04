@@ -33,6 +33,8 @@ Follow every step carefully and make sure you're replacing everything in the rig
 
 # 2. Logging in & setting up Spark
 
+Make sure you're logged into the ZHdK Wifi (otherwise this won't work).
+
 Replace *name* below with your user name for Spark.
 If the URL of the Spark is different in the future, also replace all the `spark-3f9c.byod...` with the new URL.
 
